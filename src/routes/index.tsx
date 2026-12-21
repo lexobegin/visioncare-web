@@ -8,6 +8,7 @@ import PaginaHistorial from '@/features/historial/PaginaHistorial';
 import PaginaIncidencias from '@/features/incidencias/PaginaIncidencias';
 import PaginaInstituciones from '@/features/instituciones/PaginaInstituciones';
 import PaginaMonitoreo from '@/features/monitoreo/PaginaMonitoreo';
+import PaginaNotificaciones from '@/features/notificaciones/PaginaNotificaciones';
 import PaginaReportes from '@/features/reportes/PaginaReportes';
 import PaginaUbicaciones from '@/features/ubicaciones/PaginaUbicaciones';
 import PaginaUsuarios from '@/features/usuarios/PaginaUsuarios';
@@ -51,6 +52,11 @@ export default function RouterApp() {
               <Route path="/monitoreo" element={<PaginaMonitoreo />} />
               {/* 🆕 CU21 — ubicaciones en vivo + llamadas */}
               <Route path="/ubicaciones" element={<PaginaUbicaciones />} />
+              {/* 🆕 Notificaciones push (leídas en voz en el móvil) */}
+              <Route
+                path="/notificaciones"
+                element={<PaginaNotificaciones />}
+              />
             </Route>
 
             {/* Solo ADMIN */}
