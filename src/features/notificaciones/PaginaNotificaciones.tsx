@@ -173,6 +173,7 @@ export default function PaginaNotificaciones() {
             </label>
             <Input
               id="push-titulo"
+              label="Nombre de la notificación" 
               value={titulo}
               maxLength={80}
               onChange={(e) => setTitulo(e.target.value)}
@@ -190,6 +191,7 @@ export default function PaginaNotificaciones() {
             </label>
             <Textarea
               id="push-cuerpo"
+              label="Contenido de la notificación" 
               value={cuerpo}
               maxLength={300}
               rows={3}
@@ -211,6 +213,7 @@ export default function PaginaNotificaciones() {
             </label>
             <Select
               id="push-veces"
+              label="Tipo de notificación"
               value={String(veces)}
               onChange={(e) => setVeces(Number(e.target.value) as 1 | 2)}
             >
