@@ -109,8 +109,14 @@ const ITEMS_MENU: ItemMenu[] = [
   },
   {
     ruta: '/ubicaciones',
-    etiqueta: 'Ubicaciones (CU21)',
+    etiqueta: 'Ubicaciones',
     icono: IconoUbicacion,
+    roles: ['ADMIN', 'INSTITUCION'],
+  },
+  {
+    ruta: '/notificaciones',
+    etiqueta: 'Notificaciones push',
+    icono: IconoIncidente,
     roles: ['ADMIN', 'INSTITUCION'],
   },
 ];
